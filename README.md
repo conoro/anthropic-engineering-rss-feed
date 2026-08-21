@@ -1,3 +1,5 @@
+
+
 # Anthropic Engineering RSS Feed Generator
 
 This script generates an RSS feed for Anthropic's engineering blog posts using Playwright to scrape the client-side rendered content.
@@ -53,7 +55,7 @@ python anthropic_rss.py
    - Click "Add secret"
 
 4. Update the RSS feed URL in `anthropic_rss.py`:
-   - Replace `YOUR_USERNAME/YOUR_REPO` with your GitHub username and repository name
+   - Replace `conoro/anthropic-engineering-rss-feed` with your GitHub username and repository name
    - The URL should be: `https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/anthropic_engineering_rss.xml`
 
 5. The GitHub Action will automatically:
